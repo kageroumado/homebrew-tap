@@ -1,6 +1,6 @@
 cask "sevoflurane" do
-  version "1.17.1"
-  sha256 "3ae341808d132fa6471f6ab801b3a8394c2fe883c159142803c726824ce36186"
+  version "1.17.2"
+  sha256 "e05aa66ada0620eabe60e973b4cdf7e518dc675fb7d5a3a4c50fceb619c0802a"
 
   url "https://github.com/kageroumado/sevoflurane/releases/download/v#{version}/Sevoflurane-#{version}.dmg"
   name "Sevoflurane"
